@@ -4,11 +4,11 @@ Ce guide de démarrage rapide est à destination des éditeurs qui débutent l'i
 Il présente les étapes à suivre pour récupérer les nouveaux télédossiers et gérer les notifications associées.
 
 > [!IMPORTANT]
-> Si vous intégrez déjà HubEE pour d'autres cas d'usages, vous pouvez suivre les cinématiques complètes avec le code de démarche **FormulaireQF**.
+> Si vous intégrez déjà HubEE pour d'autres cas d'usages vous devriez pouvoir utiliser votre intégration actuelle pour les démarches **FormulaireQF**.
 
 > [!NOTE]
-> Ce présente des étapes simplifiées pour faciliter votre démarrage mais vous retrouverez des informations plus complètes dans ces notes. 
-> Nous vous conseillons d'en prendre connaissance et de consulter la documentation officielle d'HubEE. Vous poureez ainsi réaliser une intégration compatible avec les autres cas d'usages supportés par HubEE.
+> Ce guide présente des étapes simplifiées pour faciliter votre démarrage mais vous retrouverez des informations plus complètes dans ces notes. 
+> Nous vous conseillons d'en prendre connaissance et de consulter la [documentation officielle d'HubEE](https://github.com/dinum-HubEE/Documentations/). Vous pourrez ainsi réaliser une intégration compatible avec les autres cas d'usages supportés par HubEE.
 
 ## Prérequis
 
