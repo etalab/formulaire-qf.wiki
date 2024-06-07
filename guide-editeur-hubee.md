@@ -178,9 +178,17 @@ echo $HUBEE_RESPONSE
 export HUBEE_BODY='{
  "actionType": "STATUS_UPDATE",
   "notification": true,
-  "caseNewStatus": "IN_PROGRESS"
+  "caseNewStatus": "IN_PROGRESS",
 }'
+```
+> [!NOTE]
+> **Pour aller plus loin**
+>
+> Il est conseillé de passer le paramètre `"message"` avec un message explicite, par exemple ici "Nous avons bien reçu votre demande, elle est en cours de traitement par nos services. Cordialement, la commune de NOM_DE_LA_COMMUNE".
+>
+> Cela permettra la mise en place futures de fonctionalités avancées (comme la notification aux usagers).
 
+```shell
 export HUBEE_RESPONSE=$(curl -X POST https://api.bas.hubee.numerique.gouv.fr/teledossiers/v1/cases/$HUBEE_CASE_ID/events \
 -H "Authorization: Bearer $HUBEE_ACCESS_TOKEN" \
 -H 'Content-Type: application/json' \
@@ -219,7 +227,15 @@ export HUBEE_BODY='{
   "notification": true,
   "caseNewStatus": "DONE"
 }'
+```
+> [!NOTE]
+> **Pour aller plus loin**
+>
+> Il est conseillé de passer le paramètre `"message"` avec un message explicite, par exemple "La prise en charge de votre demande de mise à jour du Quotient Familial est terminée. Cordialement, la commune de NOM_DE_LA_COMMUNE".
+>
+> Cela permettra la mise en place futures de fonctionalités avancées (comme la notification aux usagers).
 
+```shell
 export HUBEE_RESPONSE=$(curl -X POST https://api.bas.hubee.numerique.gouv.fr/teledossiers/v1/cases/$HUBEE_CASE_ID/events \
 -H "Authorization: Bearer $HUBEE_ACCESS_TOKEN" \
 -H 'Content-Type: application/json' \
@@ -263,7 +279,7 @@ echo $HUBEE_RESPONSE
 > graph LR
 > D{Récupération de l'évènement} -- status == RECEIVED --> E((Suppression des notifications))
 > D -- status:SENT --> F{Paramètre actionType} -- actionType == ATTACH_DEPOSIT --> H[Téléchargement des PJs] --> G[Patch de l'event] --> E
-> F -- actionType != STATUS_UPDATE --> G 
+> F -- actionType != ATTACH_DEPOSIT --> G 
 > ```
 > 
 > Dans les cas ou il faut mettre à jour l'évènement, il faudra le passer au statut "RECEIVED":
