@@ -178,7 +178,7 @@ echo $HUBEE_RESPONSE
 export HUBEE_BODY='{
  "actionType": "STATUS_UPDATE",
   "notification": true,
-  "caseNewStatus": "IN_PROGRESS",
+  "caseNewStatus": "IN_PROGRESS"
 }'
 ```
 > [!NOTE]
