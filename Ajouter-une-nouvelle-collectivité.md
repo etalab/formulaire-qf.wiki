@@ -10,8 +10,7 @@ Quand une collectivité nous envoie une demande datapass pour accéder au QF :
   - Agedi :x: (pas terminé)
 
 ## Désactiver le jeton api particulier
-
-Comme la collectivité n'aura pas l'utilité d'une jeton api particulier vu que tout passera par FQF, il faut désactiver le jeton créé lors de l'acceptation de la demande Datapass.
+Si la collectivité ne travaille pas avec un éditeur, ou ne compte simplement jamais faire de requête à API particulier elle-même mais toujours passer par FQF, alors il faut révoquer le jeton qui lui a été créé lors de l'acceptation de la demande Datapass.
 
 ## Trouver le Code COG de la collectivité
 
