@@ -26,10 +26,7 @@ Données nécessaires :
 - Nom de la collectivité
 - Siret de la collectivité
 - Code COG de la collectivité
-- Contact
-  - Email
-  - Nom
-  - Prénom
+- Email de Contact
 
 On utilise [cette spreadsheet](https://docs.google.com/spreadsheets/d/1_wr5_Npu4FSG9EnlXX3aVvOdEDGsT5I8-SPBG8oMhmc/edit?gid=0#gid=0) pour communiquer ces données à Hubee.
 
