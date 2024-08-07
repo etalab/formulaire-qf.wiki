@@ -9,6 +9,15 @@ Quand une collectivité nous envoie une demande datapass pour accéder au QF :
   - 3DOuest :heavy_check_mark: (intégration terminée)
   - Agedi :x: (pas terminé)
 
+## Trouver le Code COG de la collectivité
+
+> En cas de communauté de communes, il n'y a pas de code COG. Mettre `0000`.
+
+- Aller sur [https://annuaire-entreprises.data.gouv.fr/](https://annuaire-entreprises.data.gouv.fr/)
+- Entrer le SIRET reçu sur datapass
+- Trouver le "Code INSEE" (c'est le Code COG)
+- Si on ne le trouve pas, remonter d'un niveau dans la commune
+
 ## Créer la commune dans Hubee
 
 Demander à l'équipe Hubee si la collectivité existe déjà dans leur système, et la créer si non.
@@ -16,7 +25,7 @@ Demander à l'équipe Hubee si la collectivité existe déjà dans leur système
 Données nécessaires :
 - Nom de la collectivité
 - Siret de la collectivité
-- Code COG de la collectivité (mettre `0000` en cas de communauté de communes)
+- Code COG de la collectivité
 - Contact
   - Email
   - Nom
