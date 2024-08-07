@@ -9,8 +9,11 @@ Quand une collectivité nous envoie une demande datapass pour accéder au QF :
   - 3DOuest :heavy_check_mark: (intégration terminée)
   - Agedi :x: (pas terminé)
 
-## Désactiver le jeton api particulier
-Si la collectivité ne travaille pas avec un éditeur, ou ne compte simplement jamais faire de requête à API particulier elle-même mais toujours passer par FQF, alors il faut révoquer le jeton qui lui a été créé lors de l'acceptation de la demande Datapass.
+## Désactiver le jeton api particulier pour les collectivités sans éditeurs
+
+Si la collectivité ne compte jamais faire de requête à API particulier elle-même mais toujours passer par FQF, alors il faut révoquer le jeton qui lui a été créé lors de l'acceptation de la demande Datapass.
+
+C'est globalement le cas de toutes les communes sans éditeur ni développeurs.
 
 ## Trouver le Code COG de la collectivité
 
