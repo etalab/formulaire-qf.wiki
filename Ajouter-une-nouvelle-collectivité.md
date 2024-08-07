@@ -24,7 +24,7 @@ Données nécessaires :
 
 ## Créer un abonnement dans Hubee
 
-Ajouter un abonnement à *FormulaireQF* pour la collectivité concernée.
+Ajouter un abonnement à **FormulaireQF** pour la collectivité concernée.
 
 Si la collectivité travaille avec un éditeur, ou a ses propres devs, créer l'abonnement en *mode API*.
 
