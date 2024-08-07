@@ -3,7 +3,7 @@
 ## Recevoir une demande dapatass
 
 Quand une collectivité nous envoie une demande datapass pour accéder au QF :
-- Si elle nous précise vouloir utiliser Formulaire QF ou https//quotient-familial.numerique.gouv.fr
+- Si elle nous précise vouloir utiliser Formulaire QF ou [quotient-familial.numerique.gouv.fr](https://quotient-familial.numerique.gouv.fr)
 - Si elle nous précise vouloir recevoir le QF sur Hubee.
 - Si elle nous précise travailler avec un éditeur qu'on sait utiliser Formulaire QF
   - 3DOuest :heavy_check_mark: (intégration terminée)
