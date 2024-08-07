@@ -9,6 +9,10 @@ Quand une collectivité nous envoie une demande datapass pour accéder au QF :
   - 3DOuest :heavy_check_mark: (intégration terminée)
   - Agedi :x: (pas terminé)
 
+## Désactiver le jeton api particulier
+
+Comme la collectivité n'aura pas l'utilité d'une jeton api particulier vu que tout passera par FQF, il faut désactiver le jeton créé lors de l'acceptation de la demande Datapass.
+
 ## Trouver le Code COG de la collectivité
 
 > En cas de communauté de communes, il n'y a pas de code COG. Mettre `0000`.
