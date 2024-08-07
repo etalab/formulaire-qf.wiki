@@ -6,11 +6,20 @@ TODO
 
 ## Créer la commune dans Hubee
 
-TODO
+Demander à l'équipe Hubee si la commune existe déjà dans leur système, et la créer si non.
+
+Données nécessaires :
+- Nom de la commune
+- Siret de la commune
+- Code COG de la commune (mettre 0000 en cas de communauté de communes)
+- Contact
+  - Nom
+  - Prénom
+  - Email
 
 ## Créer un abonnement dans Hubee
 
-Abonnement à FormulaireQF
+Ajouter un abonnement à FormulaireQF pour la commune concernée
 
 ## Créer la commune dans la base de données
 
