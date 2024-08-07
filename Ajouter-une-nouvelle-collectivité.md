@@ -16,7 +16,7 @@ Demander à l'équipe Hubee si la collectivité existe déjà dans leur système
 Données nécessaires :
 - Nom de la collectivité
 - Siret de la collectivité
-- Code COG de la collectivité (mettre 0000 en cas de communauté de communes)
+- Code COG de la collectivité (mettre `0000` en cas de communauté de communes)
 - Contact
   - Email
   - Nom
