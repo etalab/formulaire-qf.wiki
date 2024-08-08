@@ -39,8 +39,15 @@ On utilise [cette spreadsheet](https://docs.google.com/spreadsheets/d/1_wr5_Npu4
 ## Créer un abonnement dans Hubee
 
 Ajouter un abonnement à **FormulaireQF** pour la collectivité concernée.
+Il est possible que l'abonnement existe déjà, créé par la team Hubee. Dans ce cas il faut juste l'activer.
 
-Si la collectivité travaille avec un éditeur, ou a ses propres devs, créer l'abonnement en *mode API*.
+## Activer l'abonnement
+
+Si la collectivité travaille avec un éditeur, ou a ses propres devs, créer l'abonnement 
+- Choisir la modalité d'accès **API**
+- **Renseigner l'Editeur**.
+- Enregistrer l'abonnement
+- Activer l'abonnement
 
 ## Créer la commune dans la base de données
 
