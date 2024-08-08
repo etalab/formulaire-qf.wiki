@@ -51,6 +51,8 @@ Si la collectivité travaille avec un éditeur, ou a ses propres devs, créer l'
 
 ## Créer la commune dans la base de données
 
+Récupérer le département pour le mettre en parenthèses dans le nom de la commune
+
 Sur le serveur de production, run :
 
 ```ruby
