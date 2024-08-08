@@ -47,7 +47,7 @@ Si la collectivité travaille avec un éditeur, ou a ses propres devs, créer l'
 - Choisir la modalité d'accès **API**
 - **Renseigner l'Editeur**.
 - Enregistrer l'abonnement
-- Activer l'abonnement
+- Activer l'abonnement (avec la date d'aujourd'hui)
 
 ## Créer la commune dans la base de données
 
