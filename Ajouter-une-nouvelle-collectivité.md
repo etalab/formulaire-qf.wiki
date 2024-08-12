@@ -27,6 +27,7 @@ C'est globalement le cas de toutes les communes sans éditeur ni développeurs.
 ## Créer la commune dans Hubee
 
 Demander à l'équipe Hubee si la collectivité existe déjà dans leur système, et la créer si non.
+Possiblité de faire la création via API sinon : https://github.com/etalab/admin_api_entreprise/pull/1579
 
 Données nécessaires :
 - Nom de la collectivité
