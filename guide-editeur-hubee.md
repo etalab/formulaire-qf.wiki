@@ -295,3 +295,72 @@ echo $HUBEE_RESPONSE
 >
 > echo $HUBEE_RESPONSE
 > ```
+
+## Contenu d'un JSON envoyé sur HubEE
+
+Le fichier ressemble à ceci : 
+
+```json
+{
+  "external_id": "external_id",
+  "pivot_identity": {
+    "codePaysLieuDeNaissance": "99135",
+    "anneeDateDeNaissance": 1979,
+    "moisDateDeNaissance": 10,
+    "jourDateDeNaissance": 15,
+    "codeInseeLieuDeNaissance": null,
+    "prenoms": ["David"],
+    "sexe": "M",
+    "nomUsuel": "Heinemeier Hansson",
+    "family_name": "Heinemeier Hansson",
+    "given_name": "David",
+    "gender": "male",
+    "birthdate": "1979-10-15",
+    "birthplace": null,
+    "birthcountry": "99135"
+  },
+  "quotient_familial": {
+    "version": "v2",
+    "regime": "CNAF",
+    "quotientFamilial": 2550,
+    "annee": 2024,
+    "mois": 2,
+    "allocataires": [
+      {
+        "nomNaissance": "Heinemeier Hansson",
+        "nomUsuel": "Heinemeier Hansson",
+        "prenoms": "David",
+        "anneeDateDeNaissance": "1979",
+        "moisDateDeNaissance": "10",
+        "jourDateDeNaissance": "15",
+        "sexe": "M"
+      }
+    ],
+    "enfants": [
+      {
+        "nomNaissance": "Heinemeier Hansson",
+        "nomUsuel": "Heinemeier Hansson",
+        "prenoms": "Jean",
+        "sexe": "M",
+        "anneeDateDeNaissance": "2016",
+        "moisDateDeNaissance": "12",
+        "jourDateDeNaissance": "13"
+      }
+    ]
+  }
+}
+```
+### Les données d'identité pivot
+
+> Les champs "codePaysLieuDeNaissance", "anneeDateDeNaissance", "moisDateDeNaissance", "jourDateDeNaissance", "codeInseeLieuDeNaissance", "prenoms", "sexe" et "nomUsuel" sont **deprecated**. Ils seront retirés à compter du 11 octobre 2024, **ne pas les utiliser**.
+
+Les données d'identité pivot correspondent aux champs originaux envoyés par FranceConnect, documentés ici : https://partenaires.franceconnect.gouv.fr/fcp/fournisseur-service (dans la section Données Usager).
+
+### Les données de quotient famililal
+
+Les données de quotient familial proviennent de l'API quotient familial V2, documentée ici : https://particulier.api.gouv.fr/developpeurs/openapi#tag/Quotient-familial/paths/~1api~1v2~1composition-familiale-v2/get
+
+Si votre usager a eu une erreur d'Allocataire non trouvé en essayant de récupérer son quotient familial via FranceConnect, il lui sera proposé d'entrer son numéro d'allocataire pour récupérer ses données sur l'API quotient familial V1, documentée ici : https://particulier.api.gouv.fr/developpeurs/openapi#tag/Quotient-familial/paths/~1api~1v2~1composition-familiale/get
+
+la clef de `"version"` renseigne de quelle API proviennent les données. Dans le cas de la V1, les champs sont légèrement différents.
+
