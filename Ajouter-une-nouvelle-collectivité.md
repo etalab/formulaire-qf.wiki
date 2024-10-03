@@ -1,5 +1,9 @@
 # Ajouter une nouvelle collectivité
 
+Il y a deux moyens d'entrer dans le process :
+- Une collectivité sans éditeur répond au sondage sur hubee, et nous lui envoyons [le lien datapass](https://api-particulier.v2.datapass.api.gouv.fr/formulaires/api-particulier-tarification-municipale-enfance/demande/nouveau) à la main, et on lui demande de préciser qu'elle veut accéder aux données via FQF.
+- Une collectivité avec éditeur passe par le datapass API particulier prérempli de son éditeur.
+
 ## Recevoir une demande dapatass
 
 Quand une collectivité nous envoie une demande datapass pour accéder au QF :
@@ -11,9 +15,28 @@ Quand une collectivité nous envoie une demande datapass pour accéder au QF :
 
 ## Désactiver le jeton api particulier pour les collectivités sans éditeurs
 
-Si la collectivité ne compte jamais faire de requête à API particulier elle-même mais toujours passer par FQF, alors il faut révoquer le jeton qui lui a été créé lors de l'acceptation de la demande Datapass.
+Si la collectivité ne compte jamais faire de requête à API particulier elle-même mais toujours passer par FQF, alors il faut révoquer le jeton qui lui a été créé lors de l'acceptation de la demande Datapass. **Demander à l'équipe technique de Datapass**
 
 C'est globalement le cas de toutes les communes sans éditeur ni développeurs.
+
+## Vérifier/Créer l'éditeur dans HubEE
+
+Si l'éditeur n'utilise pas encore HubEE, il faut qu'il fasse tout le process de qualification HubEE.
+Une fois que c'est fait, il doit être ajouté à la liste des éditeurs par l'équipe HubEE.
+
+## Faire tourner le script de JB
+
+Il "active" la commune :
+- Crée la commune dans Hubee à partir des données INSEE 
+  - l'email de contact utilisé est celui du demandeur du datapass
+- Crée l'abonnement à FQF dans HubEE, et active l'abonnement en le relie à l'éditeur
+- Crée la commune dans la liste du site FQF
+
+
+---
+# Toute la suite est désormais inutile car automatisée.
+----
+
 
 ## Trouver le Code COG de la collectivité
 
@@ -58,11 +81,10 @@ Sur le serveur de production, run :
 
 ```ruby
 collectivity = {
-  name: "Hauteluce",
+  name: "Hauteluce (73)",
   siret: "21730132400018",
   code_cog: "73132",
   status: :active,
-  departement: "73"
 }
 
 Collectivity.create(**collectivity)
