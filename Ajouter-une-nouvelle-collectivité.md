@@ -13,16 +13,18 @@ Quand une collectivité nous envoie une demande datapass pour accéder au QF :
   - 3DOuest :heavy_check_mark: (intégration terminée)
   - Agedi :x: (pas terminé)
 
-## Désactiver le jeton api particulier pour les collectivités sans éditeurs
-
-Si la collectivité ne compte jamais faire de requête à API particulier elle-même mais toujours passer par FQF, alors il faut révoquer le jeton qui lui a été créé lors de l'acceptation de la demande Datapass. **Demander à l'équipe technique de Datapass**
-
-C'est globalement le cas de toutes les communes sans éditeur ni développeurs.
 
 ## Vérifier/Créer l'éditeur dans HubEE
 
 Si l'éditeur n'utilise pas encore HubEE, il faut qu'il fasse tout le process de qualification HubEE.
 Une fois que c'est fait, il doit être ajouté à la liste des éditeurs par l'équipe HubEE.
+
+
+## Désactiver le jeton api particulier pour les collectivités sans éditeurs
+
+Si la collectivité ne compte jamais faire de requête à API particulier elle-même mais toujours passer par FQF, alors il faut révoquer le jeton qui lui a été créé lors de l'acceptation de la demande Datapass. **Demander à l'équipe technique de Datapass**
+
+C'est globalement le cas de toutes les communes sans éditeur ni développeurs.
 
 ## Faire tourner le script de JB
 
