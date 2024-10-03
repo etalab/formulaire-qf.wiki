@@ -58,10 +58,11 @@ Sur le serveur de production, run :
 
 ```ruby
 collectivity = {
-  name: "Hauteluce (73)",
+  name: "Hauteluce",
   siret: "21730132400018",
   code_cog: "73132",
   status: :active,
+  departement: "73"
 }
 
 Collectivity.create(**collectivity)
