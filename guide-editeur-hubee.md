@@ -352,8 +352,6 @@ Le fichier ressemble à ceci :
 ```
 ### Les données d'identité pivot
 
-> ⚠ Les champs "codePaysLieuDeNaissance", "anneeDateDeNaissance", "moisDateDeNaissance", "jourDateDeNaissance", "codeInseeLieuDeNaissance", "prenoms", "sexe" et "nomUsuel" sont **deprecated**. Ils seront retirés à compter du 11 octobre 2024, **ne pas les utiliser**.
-
 Les données d'identité pivot correspondent aux champs originaux envoyés par FranceConnect, documentés ici : https://partenaires.franceconnect.gouv.fr/fcp/fournisseur-service (dans la section Données Usager).
 
 ### Les données de quotient famililal
