@@ -319,6 +319,35 @@ Le fichier ressemble à ceci :
     "birthplace": null,
     "birthcountry": "99135"
   },
+  "quotient_familial_v3": {
+    "allocataires": [
+      {
+        "date_naissance": "1979-10-15",
+        "nom_naissance": "Heinemeier Hansson",
+        "nom_usage": "Heinemeier Hansson",
+        "prenoms": "David",
+        "sexe": "M",
+      },
+    ],
+    "enfants": [
+      {
+        date_naissance: "2016-12-13",
+        nom_naissance: "Heinemeier Hansson",
+        nom_usage: "Heinemeier Hansson",
+        prenoms: "Jean",
+        sexe: "M",
+      },
+    ],
+    quotient_familial: {
+      annee: 2024,
+      annee_calcul: 2024,
+      fournisseur: "CNAF",
+      mois: 2,
+      mois_calcul: 12,
+      valeur: 2550,
+    },
+    version: "v3",
+  },
   "quotient_familial": {
     "version": "v2",
     "regime": "CNAF",
