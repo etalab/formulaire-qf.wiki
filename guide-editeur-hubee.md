@@ -255,14 +255,17 @@ echo $HUBEE_RESPONSE
 
 #### Cas n°2 : L’événement est un télédossier existant
 
-Récupérons une notification pour un télédossier existant.
+Vous allez recevoir des notifications supplémentaires concernant la fermeture d'un télédossier de la part de l'émmeteur. 
+
+Dans le cadre de du process formulaireQF, ces notifications n'ont pas besoin d'être traitées, **vous devez les supprimer**. Ce sont toutes les notifications avec un eventId non null.
+
+Récupérons une notification pour un télédossier existant :
 
 ```shell
 export HUBEE_CASE_ID=$(echo $HUBEE_RESPONSE | jq -r '[.[] | select(.eventId != null) | .caseId][0]')
 export HUBEE_NOTIFICATION_ID=$(echo $HUBEE_RESPONSE | jq -r '[.[] | select(.eventId != null) | .id][0]')
 ```
 
-**Étape unique dans le cadre d’une intégration simplifiée :** Pour les notifications des télédossiers existants, vous devrez simplement les supprimer.
 
 ```shell
 export HUBEE_RESPONSE=$(curl -X DELETE https://api.bas.hubee.numerique.gouv.fr/teledossiers/v1/notifications/$HUBEE_NOTIFICATION_ID \
