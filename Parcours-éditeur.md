@@ -6,13 +6,13 @@ API Particulier permet de récupérer le Quotient Familial d’un allocataire à
 
 ![schema QF avec Identite Pivot excalidraw](https://github.com/user-attachments/assets/456bc4a9-d457-433e-a693-1ab341be1f96)
 
-Si vous n'avez pas l'identité pivot mais que vous avez un portail famille ainsi qu'une habilitation FranceConnect vous pouvez interroger API Particulier.
+Si vous n'avez pas l'identité pivot mais que vous avez un portail famille ainsi qu'une habilitation FranceConnect vous pouvez demander à vos usagers de s'identifier avec FranceConnect pour récupérer leur Quotient Familial sur API Particulier.
 
 ![schema QF avec France Connect excalidraw](https://github.com/user-attachments/assets/45131641-9cba-4650-b4e4-f2615c2decc9)
 
-#### Rôle de FQF
+#### Pourquoi utiliser le site de transmission du quotient familial ?
 
-Les collectivités **sans portail famille** ou **sans habilitation FranceConnect** peuvent utiliser FQF avec HubEE pour récupérer les données d'identité pivot ainsi que le quotient familial.
+Les collectivités **sans portail famille** ou **sans habilitation FranceConnect** peuvent renvoyer leurs usagers sur FQF et récupérer les données d'identité pivot ainsi que le quotient familial sur HubEE.
 
 ![schema FQF simplifie excalidraw](https://github.com/user-attachments/assets/f2d02eef-bafe-4c40-967d-e08090dc89a1)
 
