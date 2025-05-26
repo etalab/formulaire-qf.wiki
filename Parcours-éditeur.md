@@ -1,4 +1,4 @@
-Vous pouvez suivre ce guide pour interfacer votre système avec le Formulaire de collecte du quotient familial (abrégé "FQF" dans la suite de ce document).
+Vous pouvez suivre ce guide pour interfacer votre système avec le site de transmission du quotient familial (abrégé "FQF" dans la suite de ce document, par ce qu'on l'a longtemps appelé "Formulaire Qotient Familial" même si ce n'est pas vraiment un formulaire).
 
 ## Fonctionnement général
 
