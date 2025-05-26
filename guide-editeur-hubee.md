@@ -19,7 +19,7 @@ Ce guide présente les étapes à suivre pour récupérer les nouveaux télédos
 
 Avant de poursuivre la lecture de ce guide, assurez-vous de : 
 
-- Avoir déjà un compte sur Hubee en tant qu’éditeur. [En savoir plus](Todo vers prez) 
+- Avoir déjà un compte sur Hubee en tant qu’éditeur. [En savoir plus](https://docs.google.com/presentation/d/e/2PACX-1vTB0HiRxgOhXEjcrkN-pjdi3IfyHMNUnBpjrSbGHWmxW1IfL_jEOr0fr7YsMgWhbaW3442sFxIEfaLy/pub?start=false&loop=false&delayms=60000) 
 - Vos identifiants API HubEE à récupérer via le portail
 
 Il est conseillé d'avoir le [swagger](https://github.com/dinum-HubEE/Documentations/tree/main/Documentations%20Techniques/Swagger) à portée de main pour mieux comprendre les étapes de ce guide.
