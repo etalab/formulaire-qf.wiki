@@ -12,7 +12,7 @@ Si vous n'avez pas l'identité pivot mais que vous avez un portail famille ainsi
 
 #### Rôle de FQF
 
-Les collectivités sans portail famille ou sans habilitation FranceConnect peuvent utiliser FQF avec HubEE pour récupérer les données d'identité pivot ainsi que le quotient familial.
+Les collectivités **sans portail famille** ou **sans habilitation FranceConnect** peuvent utiliser FQF avec HubEE pour récupérer les données d'identité pivot ainsi que le quotient familial.
 
 ![schema FQF simplifie excalidraw](https://github.com/user-attachments/assets/f2d02eef-bafe-4c40-967d-e08090dc89a1)
 
