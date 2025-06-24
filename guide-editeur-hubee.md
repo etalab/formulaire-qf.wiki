@@ -88,7 +88,7 @@ export HUBEE_ACCESS_TOKEN=$(echo $HUBEE_RESPONSE | jq -r '.access_token')
 
 ```shell
 export HUBEE_RESPONSE=$(curl -X GET https://api.bas.hubee.numerique.gouv.fr/teledossiers/v1/notifications \
--d 'maxResults=1000' \
+-d 'maxResult=1000' \
 -d 'processCode=FormulaireQF' \
 -H "Authorization: Bearer $HUBEE_ACCESS_TOKEN")
 
@@ -100,7 +100,7 @@ Vous devrez récupérer plusieurs fois par jour les notifications pour traiter l
 Vous devez récupérer les notifications et les traiter **jusqu'à ce que le tableau récupéré soit vide**, il s'agit d'une "pile" à "dépiler".
 
 >[!TIP]
-> Par exemple, si vous avez 2500 notifications non traitées, vous devrez faire 4 appels avec maxResults valant 1000.
+> Par exemple, si vous avez 2500 notifications non traitées, vous devrez faire 4 appels avec maxResult valant 1000.
 > 
 > Le premier appel renverra les 1000 premières notifications que vous traiterez et supprimerez.
 >
