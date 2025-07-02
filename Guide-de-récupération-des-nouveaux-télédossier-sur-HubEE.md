@@ -390,7 +390,7 @@ Les données d'identité pivot correspondent aux champs originaux envoyés par F
 
 Les données de quotient familial proviennent de l'API quotient familial V2, documentée ici : https://particulier.api.gouv.fr/developpeurs/openapi#tag/Quotient-familial/paths/~1api~1v2~1composition-familiale-v2/get
 
-Si votre usager a eu une erreur `Le dossier allocataire n'a pas été trouvé auprès de la CNAF` en essayant de récupérer son quotient familial via FranceConnect, il lui sera proposé d'entrer son numéro d'allocataire pour récupérer ses données sur l'API quotient familial V1, documentée ici : https://particulier.api.gouv.fr/developpeurs/openapi#tag/Quotient-familial/paths/~1api~1v2~1composition-familiale/get
+Si votre usager a eu une erreur `Le dossier allocataire n'a pas été trouvé auprès de la CNAF` en essayant de récupérer son quotient familial via FranceConnect, il lui sera proposé d'entrer son numéro d'allocataire pour récupérer ses données sur l'API quotient familial V1, documentée ici : https://particulier.api.gouv.fr/developpeurs/openapi-v2#tag/Quotient-familial/paths/~1api~1v2~1composition-familiale-v2/get
 
 Le champ `"version"` renseigne de quelle API proviennent les données. Dans le cas de la V1, les champs sont légèrement différents.
 
