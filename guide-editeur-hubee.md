@@ -255,7 +255,7 @@ echo $HUBEE_RESPONSE
 
 #### Cas n°2 : L’événement est un télédossier existant
 
-Vous allez recevoir des notifications supplémentaires concernant la fermeture d'un télédossier de la part de l'émmeteur. 
+Vous allez recevoir des notifications supplémentaires concernant la fermeture d'un télédossier de la part de l'émmetteur. 
 
 Dans le cadre de du process formulaireQF, ces notifications n'ont pas besoin d'être traitées, **vous devez les supprimer**. Ce sont toutes les notifications avec un eventId non null.
 
