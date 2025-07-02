@@ -307,14 +307,6 @@ Le fichier ressemble à ceci :
 {
   "external_id": "external_id",
   "pivot_identity": {
-    "codePaysLieuDeNaissance": "99135",
-    "anneeDateDeNaissance": 1979,
-    "moisDateDeNaissance": 10,
-    "jourDateDeNaissance": 15,
-    "codeInseeLieuDeNaissance": null,
-    "prenoms": ["David"],
-    "sexe": "M",
-    "nomUsuel": "Heinemeier Hansson",
     "family_name": "Heinemeier Hansson",
     "given_name": "David",
     "gender": "male",
