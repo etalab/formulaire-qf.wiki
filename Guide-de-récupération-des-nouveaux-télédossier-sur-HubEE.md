@@ -1,3 +1,5 @@
+Note : Le guide pour récupérer les données via le portail : https://docs.numerique.gouv.fr/docs/ff4c7a80-1acb-4d52-b65e-37c0625a2798/
+
 # Récupérer les données de quotient familial dans HubEE
 
 Ce guide de démarrage rapide est à destination des éditeurs qui débutent l'intégration de leur service informatique avec [HubEE ](https://www.hubee.numerique.gouv.fr/) dans le cadre du cas d'usage “formulaire de collecte du quotient familial” proposé par API Particulier. 
