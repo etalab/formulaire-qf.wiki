@@ -11,7 +11,7 @@ Ce guide présente les étapes à suivre pour récupérer les nouveaux télédos
 > [!NOTE]
 > **Pour aller plus loin**
 >
-> Ce guide est une version simplifiée d’intégration à Hubee vous permettant de mettre en place les fonctionnalités minimales pour faire tourner le service “formulaire de collecte du quotient familial”C’est pourquoi, des notes, sous la même forme que celle-ci, ponctuent cette documentation, afin de vous inviter à aller plus loin dans l’intégration Hubee afin notamment de la rendre compatible avec d’autres cas d’usages. 
+> Ce guide est une version simplifiée d’intégration à Hubee vous permettant de mettre en place les fonctionnalités minimales pour faire tourner le service “formulaire de collecte du quotient familial”. C’est pourquoi, des notes, sous la même forme que celle-ci, ponctuent cette documentation, afin de vous inviter à aller plus loin dans l’intégration Hubee afin notamment de la rendre compatible avec d’autres cas d’usages. 
 > 
 > Nous vous conseillons de consulter la [documentation officielle d'HubEE](https://github.com/dinum-HubEE/Documentations/)
 
@@ -29,6 +29,15 @@ export HUBEE_CLIENT_ID=votre_token_à_récupérer_via_le_portail
 export HUBEE_CLIENT_SECRET=votre_token_à_récupérer_via_le_portail
 ```
 
+## ⚠️ À lire avant de débuter
+
+Ce guide décrit la mise en place **minimum** d'HubEE pour le cas d'usage FormulaireQF. 
+
+La cinématique de FormulaireQF sur HubEE est assez simple mais il est tout de même très important de suivre **toutes les étapes**, notamment concernant les notifications.
+
+HubEE se base sur ces notifications pour faire avancer le statut des télédossiers puis pour archiver et enfin supprimer les télédossiers et leur contenu. FormulaireQF se base aussi sur ces notifications pour faire avancer le statut des demandes.
+
+Celles-ci doivent donc être dépilées (traitées et supprimées) au moins une fois par jour (et par environnement).
 
 ## Cinématique
 
